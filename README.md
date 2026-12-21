@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/anushkap611/Leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anushkap611/Leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anushkap611/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## String
 |  |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/anushkap611/Leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0680-valid-palindrome-ii](https://github.com/anushkap611/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anushkap611/Leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/anushkap611/Leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2409-count-days-spent-together](https://github.com/anushkap611/Leetcode-solutions/tree/master/2409-count-days-spent-together) |
 ## Trie
 |  |
